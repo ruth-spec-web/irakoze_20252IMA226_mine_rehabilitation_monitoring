@@ -1,1 +1,10 @@
 
+# Normalized Datasets
+
+This folder contains datasets transformed into a normalized structure for database design.
+
+## UTM Vegetation Dataset
+
+- `UTM_SamplingData_1NF.xlsx`: Contains the UTM vegetation observations reorganized into First Normal Form (1NF).
+- Each row represents one plot observed on one survey date.
+- The workbook contains 344 plot-date observations from 94 sampling plots across three sites.
