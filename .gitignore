@@ -1,0 +1,24 @@
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Temporary editor files
+*.tmp
+*.temp
+*.swp
+*~
+
+# Log files
+*.log
+
+# Oracle export and backup files
+*.dmp
+*.bak
+*.trc
+
+# SQL Developer user settings
+.sqldeveloper/
+
+# Operating system files
+.DS_Store
